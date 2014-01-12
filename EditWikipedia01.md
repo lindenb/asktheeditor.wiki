@@ -22,6 +22,25 @@ MMIHS by identifying causative ACTG2 mutations.*
 
 This article is about "**Megacystis-microcolon-intestinal hypoperistalsis**" and the gene "**ACTG2**"
 
+##Create an account on Wikipedia
+
+See https://en.wikipedia.org/wiki/Help:Logging_in#Creating_an_account
+
+##Sign-in wikipedia
+
+See https://en.wikipedia.org/wiki/Help:Logging_in
+
+##Create a reference for wikipedia
+go to http://tools.wmflabs.org/citation-template-filling/cgi-bin/index.cgi and use the pubmed identifier (here it is  24337657 ) to generate the reference:  http://tools.wmflabs.org/citation-template-filling/cgi-bin/index.cgi?ddb=&type=pubmed_id&id=24337657
+
+The text generated is:
+```
+{{cite journal |author=Thorson W, Diaz-Horta O, Foster J, ''et al.'' |title=De novo ACTG2 mutations 
+cause congenital distended bladder, microcolon, and intestinal hypoperistalsis |journal=Hum. Genet. 
+|volume= |issue= |pages= |year=2013 |month=December |pmid=24337657 |doi=10.1007/s00439-013-1406-0 |url=}}
+```
+
+
 Searching wikipedia for "**Megacystis-microcolon-intestinal hypoperistalsis**" returns the following article:
 
 http://en.wikipedia.org/wiki/Berdon_syndrome
