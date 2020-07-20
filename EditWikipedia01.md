@@ -31,7 +31,7 @@ See https://en.wikipedia.org/wiki/Help:Logging_in#Creating_an_account
 See https://en.wikipedia.org/wiki/Help:Logging_in
 
 ##Create a reference for wikipedia
-go to http://tools.wmflabs.org/citation-template-filling/cgi-bin/index.cgi and use the pubmed identifier (here it is  24337657 ) to generate the reference:  http://tools.wmflabs.org/citation-template-filling/cgi-bin/index.cgi?ddb=&type=pubmed_id&id=24337657
+go to https://citation-template-filling.toolforge.org/cgi-bin/index.cgi and use the pubmed identifier (here it is  24337657 ) to generate the reference:  https://citation-template-filling.toolforge.org/cgi-bin/index.cgi?ddb=&type=pubmed_id&id=24337657
 
 The text generated is:
 ```
